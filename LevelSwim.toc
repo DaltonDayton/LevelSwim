@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Level Swim
+## Notes: Shows a button in Aquatic Form that levels your swimming pitch to horizontal.
+## Author: Xavaat
+## Version: @project-version@
+## IconTexture: Interface\AddOns\LevelSwim\icon
+
+LevelSwim.lua

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="80%">
+      <stop offset="0" stop-color="#1c5d7d"/>
+      <stop offset="1" stop-color="#06161f"/>
+    </radialGradient>
+    <linearGradient id="seal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b4d2de"/>
+      <stop offset="1" stop-color="#5a7f92"/>
+    </linearGradient>
+    <g id="swimmer">
+      <path fill="url(#seal)" stroke="#07202c" stroke-width="12" stroke-linejoin="round"
+        d="M420 258 Q388 206 300 202 Q200 200 138 244 L84 204 Q76 256 84 308 L138 272 Q200 314 300 312 Q388 308 420 258 Z"/>
+      <path fill="#7fa3b5" stroke="#07202c" stroke-width="12" stroke-linejoin="round" d="M304 304 Q290 358 236 368 Q254 330 254 306 Z"/>
+      <circle cx="372" cy="242" r="9" fill="#07202c"/>
+    </g>
+  </defs>
+  <rect width="512" height="512" rx="72" fill="url(#bg)"/>
+  <rect x="10" y="10" width="492" height="492" rx="64" fill="none" stroke="#d9a441" stroke-width="6"/>
+  <!-- water surface -->
+  <path fill="none" stroke="#7fd0e8" stroke-width="12" stroke-linecap="round" d="M52 92 q34 -30 68 0 t68 0 t68 0 t68 0 t68 0 t68 0"/>
+  <!-- where the swimmer was heading -->
+  <g opacity=".32" transform="rotate(-32 256 286)"><use xlink:href="#swimmer" y="30"/></g>
+  <!-- levelled out -->
+  <use xlink:href="#swimmer" y="40"/>
+  <!-- the correction -->
+  <path d="M398 128 Q458 180 450 246" fill="none" stroke="#07202c" stroke-width="26" stroke-linecap="round"/>
+  <path d="M398 128 Q458 180 450 246" fill="none" stroke="#ffd866" stroke-width="14" stroke-linecap="round"/>
+  <path d="M414 232 L450 278 L486 236 Z" fill="#ffd866" stroke="#07202c" stroke-width="7" stroke-linejoin="round"/>
+</svg>
