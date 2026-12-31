@@ -25,8 +25,6 @@ While you are swimming, Level Swim shows a **Level** button. Click it and your s
 
 ![Placeholder: swimming pitched up or down before clicking Level. Upload swim-before-level.png in the Images tab and embed that URL.](CURSEFORGE_IMAGE_URL_swim-before-level)
 
-![Placeholder: Level button dragged to a new spot while swimming. Upload level-button-moved.png in the Images tab and embed that URL.](CURSEFORGE_IMAGE_URL_level-button-moved)
-
 ## Good to know
 
 - **Level** works once per click. Looking up or down afterward pitches you again.

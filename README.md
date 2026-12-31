@@ -25,7 +25,7 @@ The **Level** button appears only while you are swimming, unless you have dismis
 3. Drag the button with the left mouse button to move it. The new spot lasts until you reload or log out.
 4. Type `/levelswim` to hide the button. Type it again to show it while swimming. Chat confirms which state you chose.
 
-> **Screenshot still needed.** Before-and-after pitch shots, the moved button, and the dismissed state are listed in [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md).
+> **Screenshot still needed.** Before-and-after pitch shots are listed in [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md).
 
 ![Placeholder: swimming pitched up or down, with the Level button visible. Image still needs capturing.](docs/images/swim-before-level.png)
 
