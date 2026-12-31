@@ -1,6 +1,10 @@
 # Level Swim
 
-A World of Warcraft addon for anyone who swims, druids in Aquatic Form most of all. While you are swimming it shows a **Level** button; click it and your swimming pitch snaps to horizontal, so you stop drifting up out of the water or down toward the bottom.
+A World of Warcraft addon that shows a **Level** button while you swim. Click it and your swimming pitch snaps to horizontal, so you stop drifting up out of the water or down toward the bottom.
+
+> **Screenshot still needed.** `docs/images/swim-after-level.png` has not been captured yet. See [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md).
+
+![Placeholder: character swimming horizontally after clicking Level. Image still needs capturing.](docs/images/swim-after-level.png)
 
 ## Features
 
@@ -8,15 +12,37 @@ A World of Warcraft addon for anyone who swims, druids in Aquatic Form most of a
 - **Only there when you need it**: the button shows while you are swimming and hides when you leave the water.
 - **Movable**: drag the button to where you want it.
 - **Easy to dismiss**: type `/levelswim` to hide the button, and again to bring it back. The choice is remembered.
-- **Zero setup**: no options window; it works as soon as it is installed.
+- **Zero setup**: no options window and no keybind; it works as soon as it is installed.
 
-## Good to know
+## How leveling works
 
-Clicking the button also turns your character to face where the camera is pointing, the same as tapping the right mouse button.
+The **Level** button appears only while you are swimming, unless you have dismissed it. Clicking it levels your swimming pitch, then leaves the camera free so you can look up or down again. The click does not keep you locked to horizontal.
+
+## Usage
+
+1. Swim into water deep enough that you are swimming, not wading. The **Level** button appears in the lower center of the screen.
+2. Face the way you want to go, then click **Level**. Your swimming pitch snaps to horizontal.
+3. Drag the button with the left mouse button to move it. The new spot lasts until you reload or log out.
+4. Type `/levelswim` to hide the button. Type it again to show it while swimming. Chat confirms which state you chose.
+
+> **Screenshot still needed.** Before-and-after pitch shots, the moved button, and the dismissed state are listed in [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md).
+
+![Placeholder: swimming pitched up or down, with the Level button visible. Image still needs capturing.](docs/images/swim-before-level.png)
 
 ## Install
 
-Get it from CurseForge, or copy this folder into `Interface/AddOns/` as `LevelSwim`.
+Get it from [CurseForge](https://www.curseforge.com/wow/addons/levelswim) with the CurseForge app, or install by hand:
+
+1. Download the zip from CurseForge or from [GitHub releases](https://github.com/DaltonDayton/LevelSwim/releases).
+2. Extract it so the addon folder is `Interface/AddOns/LevelSwim`.
+3. Confirm that folder contains `LevelSwim.toc`, then restart the game or type `/reload`.
+
+## Known limitations
+
+- **Level** works once per click. Looking up or down afterward pitches you again.
+- Clicking **Level** also turns your character to face the camera, the same as tapping the right mouse button, unless you were already mouse-looking.
+- The button position is not saved. After a reload it returns to the lower center of the screen.
+- There is no keybinding and no options panel. `/levelswim` only hides or shows the button.
 
 ## Release
 
