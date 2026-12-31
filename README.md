@@ -44,16 +44,6 @@ Get it from [CurseForge](https://www.curseforge.com/wow/addons/levelswim) with t
 - The button position is not saved. After a reload it returns to the lower center of the screen.
 - There is no keybinding and no options panel. `/levelswim` only hides or shows the button.
 
-## Release
-
-The repository secret `CF_API_KEY` is already set. Push an annotated `v*` tag that matches the new `CHANGELOG.md` entry, or open **Actions** → **release** → **Run workflow** and enter an existing tag.
-
-The packager builds the zip from that tag, uploads it to CurseForge project `1921727`, and creates a GitHub release for the same tag. Later tags read the project id from `LevelSwim.toc`. The workflow also passes `-p 1921727` so a tag whose TOC predates that field still uploads.
-
-To package a tag and create only the GitHub release, run the workflow with **skip_curseforge** checked. That path passes `-L` to the packager, which skips the CurseForge upload.
-
-`v1.0.0` was tagged on `main` before this workflow and the TOC project id landed, so that existing tag will not start a release on its own. Leave the tag where it is. `v1.0.0` is already on CurseForge and already has a GitHub release.
-
 ## License
 
 [MIT](LICENSE)
