@@ -4,12 +4,12 @@ These shots still need capturing in game. Do not mock them up. Save each file as
 
 Use a 16:9 window. Recommended size is **1920×1080**. Keep the default UI scale unless a shot says otherwise. Hide extra bags and maps so the character, water, and **Level** button stay readable.
 
-Swim in water deep enough that the character is swimming, not wading. A harbor, lake, or coastline works. Use the same stretch of water for the before and after pair so the angle change is obvious.
+Start swimming, at the surface or underwater. A harbor, lake, or coastline works. Use the same stretch of water for the before and after pair so the angle change is obvious.
 
 ## 1. Before: pitched swimming
 
 - **What to show:** the character swimming clearly pitched up or down, with the **Level** button visible in its default lower-center spot.
-- **Where and how:** enter deep water, hold right-click or otherwise look up toward the surface or down toward the bottom until the body is angled, then take the shot before clicking **Level**. Keep the camera behind the character so the pitch reads at a glance.
+- **Where and how:** start swimming at the surface or underwater, hold right-click or otherwise look up or down until the body is angled, then take the shot before clicking **Level**. Keep the camera behind the character so the pitch reads at a glance.
 - **Filename:** `docs/images/swim-before-level.png`
 - **Recommended size:** 1920×1080
 

@@ -18,7 +18,7 @@ While you are swimming, Level Swim shows a **Level** button. Click it and your s
 
 ## How to use it
 
-1. Swim into water deep enough that you are swimming. The **Level** button appears in the lower center of the screen.
+1. Start swimming, at the surface or underwater. The **Level** button appears in the lower center of the screen.
 2. Face the way you want to go, then click **Level**.
 3. Drag the button if it sits in the way.
 4. Type `/levelswim` to hide the button, and again to bring it back.

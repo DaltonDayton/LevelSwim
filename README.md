@@ -20,7 +20,7 @@ The **Level** button appears only while you are swimming, unless you have dismis
 
 ## Usage
 
-1. Swim into water deep enough that you are swimming, not wading. The **Level** button appears in the lower center of the screen.
+1. Start swimming, at the surface or underwater. The **Level** button appears in the lower center of the screen.
 2. Face the way you want to go, then click **Level**. Your swimming pitch snaps to horizontal.
 3. Drag the button with the left mouse button to move it. The new spot lasts until you reload or log out.
 4. Type `/levelswim` to hide the button. Type it again to show it while swimming. Chat confirms which state you chose.
