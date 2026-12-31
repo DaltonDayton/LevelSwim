@@ -1,15 +1,6 @@
-local AQUATIC_FORM_ID = 4
-local AQUATIC_SPELL_ID = 1066
 local DEFAULT_PITCH_LIMIT = 88
 local RELEASE_DELAY = 0
-
-local function inAquaticForm()
-    if GetShapeshiftFormID() == AQUATIC_FORM_ID then return true end
-    local index = GetShapeshiftForm()
-    if index == 0 then return false end
-    local _, _, _, spellID = GetShapeshiftFormInfo(index)
-    return spellID == AQUATIC_SPELL_ID
-end
+local SWIM_CHECK_INTERVAL = 0.25
 
 local button = CreateFrame("Button", "LevelSwimButton", UIParent, "UIPanelButtonTemplate")
 button:SetSize(80, 28)
@@ -32,8 +23,17 @@ button:SetScript("OnClick", function()
     end)
 end)
 
-button:RegisterEvent("PLAYER_ENTERING_WORLD")
-button:RegisterEvent("UPDATE_SHAPESHIFT_FORM")
-button:SetScript("OnEvent", function(self)
-    self:SetShown(inAquaticForm())
+local function dismissed()
+    return LevelSwimDB ~= nil and LevelSwimDB.dismissed == true
+end
+
+C_Timer.NewTicker(SWIM_CHECK_INTERVAL, function()
+    button:SetShown(IsSwimming() and not dismissed())
 end)
+
+SLASH_LEVELSWIM1 = "/levelswim"
+SlashCmdList.LEVELSWIM = function()
+    LevelSwimDB = LevelSwimDB or {}
+    LevelSwimDB.dismissed = not LevelSwimDB.dismissed
+    print("Level Swim: button " .. (LevelSwimDB.dismissed and "hidden" or "shown while swimming") .. ". Type /levelswim to switch.")
+end
