@@ -2,9 +2,7 @@
 
 A World of Warcraft addon that shows a **Level** button while you swim. Click it and your swimming pitch snaps to horizontal, so you stop drifting up out of the water or down toward the bottom.
 
-> **Screenshot still needed.** `docs/images/swim-after-level.png` has not been captured yet. See [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md).
-
-![Placeholder: character swimming horizontally after clicking Level. Image still needs capturing.](docs/images/swim-after-level.png)
+![Swimming level after clicking Level](docs/images/swim-after-level.png)
 
 ## Features
 
@@ -25,9 +23,7 @@ The **Level** button appears only while you are swimming, unless you have dismis
 3. Drag the button with the left mouse button to move it. The new spot lasts until you reload or log out.
 4. Type `/levelswim` to hide the button. Type it again to show it while swimming. Chat confirms which state you chose.
 
-> **Screenshot still needed.** Before-and-after pitch shots are listed in [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md).
-
-![Placeholder: swimming pitched up or down, with the Level button visible. Image still needs capturing.](docs/images/swim-before-level.png)
+![Swimming pitched up before clicking Level](docs/images/swim-before-level.png)
 
 ## Install
 

@@ -1,6 +1,6 @@
 # Screenshot plan
 
-These shots still need capturing in game. Do not mock them up. Save each file as a PNG under `docs/images/` with the filename below, then drop the same files into the CurseForge project's **Images** tab and replace the `CURSEFORGE_IMAGE_URL_*` placeholders in [CURSEFORGE_DESCRIPTION.md](CURSEFORGE_DESCRIPTION.md).
+These shots are captured and saved under `docs/images/` (2560×1440 windowed, top 28 px cropped, scaled to 1920 wide). To retake one, save it as a PNG with the filename below. Drop the same files into the CurseForge project's **Images** tab and replace the `CURSEFORGE_IMAGE_URL_*` placeholders in [CURSEFORGE_DESCRIPTION.md](CURSEFORGE_DESCRIPTION.md).
 
 ## Capture setup (3440x1440 ultrawide)
 
