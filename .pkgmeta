@@ -2,6 +2,7 @@ package-as: LevelSwim
 
 ignore:
   - README.md
+  - docs
 
 manual-changelog:
   filename: CHANGELOG.md
