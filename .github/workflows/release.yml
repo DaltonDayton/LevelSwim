@@ -1,0 +1,70 @@
+name: Package and release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Annotated tag to package and upload (for example v1.0.0)"
+        required: true
+        default: "v1.0.0"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Resolve tag
+        id: tag
+        env:
+          INPUT_TAG: ${{ github.event.inputs.tag }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            tag="${INPUT_TAG}"
+          else
+            tag="${GITHUB_REF_NAME}"
+          fi
+          case "$tag" in
+            v*) ;;
+            *)
+              echo "Tag must start with v (got: ${tag})" >&2
+              exit 1
+              ;;
+          esac
+          echo "name=${tag}" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          ref: ${{ steps.tag.outputs.name }}
+
+      - name: Restore annotated tags
+        # actions/checkout can rewrite the triggering tag as a lightweight tag.
+        # Fetch the real tag objects so the packager sees an annotated release.
+        run: git fetch --tags --force
+
+      - name: Require CurseForge API key
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+        run: |
+          if [ -z "$CF_API_KEY" ]; then
+            echo "CF_API_KEY repository secret is not set." >&2
+            echo "Add it under Settings -> Secrets and variables -> Actions." >&2
+            exit 1
+          fi
+
+      - name: Package and release
+        uses: BigWigsMods/packager@v2
+        with:
+          # Pass the CurseForge project ID explicitly so v1.0.0 can upload even
+          # though that tagged commit's TOC does not contain X-Curse-Project-ID.
+          args: -p 1921727
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}

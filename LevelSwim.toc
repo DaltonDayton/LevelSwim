@@ -5,5 +5,7 @@
 ## Version: @project-version@
 ## SavedVariables: LevelSwimDB
 ## IconTexture: Interface\AddOns\LevelSwim\icon
+## X-Website: https://github.com/DaltonDayton/LevelSwim
+## X-Curse-Project-ID: 1921727
 
 LevelSwim.lua
